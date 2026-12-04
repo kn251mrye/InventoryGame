@@ -1,0 +1,29 @@
+﻿<Page x:Class="InventoryGame.Pages.InventoryPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="#1E1E2E">
+    <Grid Margin="20">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="2*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Екіпіровані речі (Drop-зона) -->
+        <Border Grid.Column="0" Background="#2A2A3C" CornerRadius="8" Padding="15" Margin="0,0,15,0"
+                AllowDrop="True" Drop="EquippedZone_Drop">
+            <StackPanel>
+                <TextBlock Text="Екіпіровано (перетягніть сюди)" Foreground="White" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+                <WrapPanel x:Name="EquippedPanel"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Рюкзак (Drop-зона) -->
+        <Border Grid.Column="1" Background="#2A2A3C" CornerRadius="8" Padding="15"
+                AllowDrop="True" Drop="BagZone_Drop">
+            <StackPanel>
+                <TextBlock Text="Рюкзак (перетягніть сюди, щоб зняти)" Foreground="White" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+                <WrapPanel x:Name="BagPanel"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>

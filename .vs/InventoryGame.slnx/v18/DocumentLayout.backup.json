@@ -1,0 +1,351 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\AppData\\Local\\Temp\\.vsdbgsrc\\8646a45aed9b4ef7416dfd57c3236af05a7ffe9a232b7b6c9cfed2434fb72a85\\ResourcePart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\pages\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\pages\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\pages\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\pages\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\services\\gameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\services\\gameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\pages\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\pages\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\pages\\dungeonpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\pages\\dungeonpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\pages\\inventorypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\pages\\inventorypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\services\\currencyhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\services\\currencyhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\models\\inventorydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\models\\inventorydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\pages\\dungeonpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\pages\\dungeonpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\pages\\shoppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\pages\\shoppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\pages\\shoppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\pages\\shoppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\pages\\inventorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\pages\\inventorypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\services\\currentsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\services\\currentsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\models\\vwsimpleplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\models\\vwsimpleplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\models\\vwrichplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\models\\vwrichplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\models\\vwplayeritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\models\\vwplayeritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|d:\\\u043E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\inventorygame\\inventorygame\\models\\vwdungeonpopularity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1DC1DBD-B4C6-4543-87FB-9DC42E2C977A}|InventoryGame\\InventoryGame.csproj|solutionrelative:inventorygame\\models\\vwdungeonpopularity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InventoryDbContext.cs",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Models\\InventoryDbContext.cs",
+              "RelativeDocumentMoniker": "InventoryGame\\Models\\InventoryDbContext.cs",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Models\\InventoryDbContext.cs",
+              "RelativeToolTip": "InventoryGame\\Models\\InventoryDbContext.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAuwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:45:04.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CurrencyHelper.cs",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Services\\CurrencyHelper.cs",
+              "RelativeDocumentMoniker": "InventoryGame\\Services\\CurrencyHelper.cs",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Services\\CurrencyHelper.cs",
+              "RelativeToolTip": "InventoryGame\\Services\\CurrencyHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:45:45.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameService.cs",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Services\\GameService.cs",
+              "RelativeDocumentMoniker": "InventoryGame\\Services\\GameService.cs",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Services\\GameService.cs",
+              "RelativeToolTip": "InventoryGame\\Services\\GameService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAmwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:46:44.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "InventoryGame\\Pages\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\MainWindow.xaml.cs",
+              "RelativeToolTip": "InventoryGame\\Pages\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:41:18.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "InventoryGame\\Pages\\MainWindow.xaml",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\MainWindow.xaml",
+              "RelativeToolTip": "InventoryGame\\Pages\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-22T16:41:21.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResourcePart.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\AppData\\Local\\Temp\\.vsdbgsrc\\8646a45aed9b4ef7416dfd57c3236af05a7ffe9a232b7b6c9cfed2434fb72a85\\ResourcePart.cs",
+              "ToolTip": "C:\\Users\\Admin\\AppData\\Local\\Temp\\.vsdbgsrc\\8646a45aed9b4ef7416dfd57c3236af05a7ffe9a232b7b6c9cfed2434fb72a85\\ResourcePart.cs [Read Only]",
+              "ViewState": "AgIAABMAAAAAAAAAAAAlwCcAAAAEAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:58:20.142Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "InventoryGame\\Pages\\LoginPage.xaml.cs",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\LoginPage.xaml.cs",
+              "RelativeToolTip": "InventoryGame\\Pages\\LoginPage.xaml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:48:29.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DungeonPage.xaml",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\DungeonPage.xaml",
+              "RelativeDocumentMoniker": "InventoryGame\\Pages\\DungeonPage.xaml",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\DungeonPage.xaml",
+              "RelativeToolTip": "InventoryGame\\Pages\\DungeonPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-22T16:49:51.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\App.xaml",
+              "RelativeDocumentMoniker": "InventoryGame\\App.xaml",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\App.xaml",
+              "RelativeToolTip": "InventoryGame\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-22T16:58:47.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InventoryPage.xaml.cs",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\InventoryPage.xaml.cs",
+              "RelativeDocumentMoniker": "InventoryGame\\Pages\\InventoryPage.xaml.cs",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\InventoryPage.xaml.cs",
+              "RelativeToolTip": "InventoryGame\\Pages\\InventoryPage.xaml.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAQwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:49:10.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DungeonPage.xaml.cs",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\DungeonPage.xaml.cs",
+              "RelativeDocumentMoniker": "InventoryGame\\Pages\\DungeonPage.xaml.cs",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\DungeonPage.xaml.cs",
+              "RelativeToolTip": "InventoryGame\\Pages\\DungeonPage.xaml.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAQwEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:49:59.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "InventoryGame\\Pages\\LoginPage.xaml",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\LoginPage.xaml",
+              "RelativeToolTip": "InventoryGame\\Pages\\LoginPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-22T16:48:25.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ShopPage.xaml.cs",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\ShopPage.xaml.cs",
+              "RelativeDocumentMoniker": "InventoryGame\\Pages\\ShopPage.xaml.cs",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\ShopPage.xaml.cs",
+              "RelativeToolTip": "InventoryGame\\Pages\\ShopPage.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:49:38.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ShopPage.xaml",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\ShopPage.xaml",
+              "RelativeDocumentMoniker": "InventoryGame\\Pages\\ShopPage.xaml",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\ShopPage.xaml",
+              "RelativeToolTip": "InventoryGame\\Pages\\ShopPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-22T16:49:24.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "InventoryPage.xaml",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\InventoryPage.xaml",
+              "RelativeDocumentMoniker": "InventoryGame\\Pages\\InventoryPage.xaml",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Pages\\InventoryPage.xaml",
+              "RelativeToolTip": "InventoryGame\\Pages\\InventoryPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-22T16:48:58.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CurrentSession.cs",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Services\\CurrentSession.cs",
+              "RelativeDocumentMoniker": "InventoryGame\\Services\\CurrentSession.cs",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Services\\CurrentSession.cs",
+              "RelativeToolTip": "InventoryGame\\Services\\CurrentSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:46:11.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "VwSimplePlayer.cs",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Models\\VwSimplePlayer.cs",
+              "RelativeDocumentMoniker": "InventoryGame\\Models\\VwSimplePlayer.cs",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Models\\VwSimplePlayer.cs",
+              "RelativeToolTip": "InventoryGame\\Models\\VwSimplePlayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:45:20.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "VwRichPlayer.cs",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Models\\VwRichPlayer.cs",
+              "RelativeDocumentMoniker": "InventoryGame\\Models\\VwRichPlayer.cs",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Models\\VwRichPlayer.cs",
+              "RelativeToolTip": "InventoryGame\\Models\\VwRichPlayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:45:19.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "VwPlayerItem.cs",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Models\\VwPlayerItem.cs",
+              "RelativeDocumentMoniker": "InventoryGame\\Models\\VwPlayerItem.cs",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Models\\VwPlayerItem.cs",
+              "RelativeToolTip": "InventoryGame\\Models\\VwPlayerItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:45:17.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "VwDungeonPopularity.cs",
+              "DocumentMoniker": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Models\\VwDungeonPopularity.cs",
+              "RelativeDocumentMoniker": "InventoryGame\\Models\\VwDungeonPopularity.cs",
+              "ToolTip": "D:\\\u041E\u0441\u043D\u043E\u0432\u0438 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u0443\u0432\u0430\u043D\u043D\u044F \u043F\u0440\u043E\u0435\u043A\u0442\u0438\\InventoryGame\\InventoryGame\\Models\\VwDungeonPopularity.cs",
+              "RelativeToolTip": "InventoryGame\\Models\\VwDungeonPopularity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:45:15.394Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

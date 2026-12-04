@@ -1,0 +1,16 @@
+﻿<Page x:Class="InventoryGame.Pages.LoginPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="#1E1E2E">
+    <Border Width="320" Padding="25" Background="#2A2A3C" CornerRadius="10" VerticalAlignment="Center" HorizontalAlignment="Center">
+        <StackPanel>
+            <TextBlock Text="Вхід у гру (Тест)" Foreground="White" FontSize="22" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,15"/>
+
+            <TextBlock Text="Нікнейм гравця (або залиште пустим для першого гравця):" Foreground="#CCCCCC" TextWrapping="Wrap" Margin="0,0,0,8"/>
+            <TextBox x:Name="TxtNickname" Height="32" Padding="5" Margin="0,0,0,15"/>
+
+            <Button Content="Увійти" Height="36" Background="#4CAF50" Foreground="White" FontWeight="Bold" Click="BtnLogin_Click"/>
+            <TextBlock x:Name="TxtError" Foreground="#FF6B6B" Margin="0,10,0,0" HorizontalAlignment="Center" TextWrapping="Wrap"/>
+        </StackPanel>
+    </Border>
+</Page>
