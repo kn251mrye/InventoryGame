@@ -1,0 +1,86 @@
+<Window x:Class="InventoryGame.Pages.BattleResultWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="InventoryDungeon — Підсумок бою"
+        Width="490" SizeToContent="Height"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        Background="{StaticResource BgDarkBrush}">
+    <Border Margin="14" Style="{StaticResource CardBorderStyle}" BorderBrush="{StaticResource AccentGoldBrush}" BorderThickness="1.6" Padding="20">
+        <StackPanel>
+            <!-- Заголовок і підземелля -->
+            <DockPanel Margin="0,0,0,14">
+                <Border Width="64" Height="64" Background="{StaticResource BgDarkBrush}"
+                        BorderBrush="{StaticResource BorderSubtleBrush}" BorderThickness="1.2"
+                        CornerRadius="8" Padding="5" Margin="0,0,14,0">
+                    <Image x:Name="ImgDungeon"/>
+                </Border>
+                <StackPanel VerticalAlignment="Center">
+                    <TextBlock x:Name="TxtTitle"
+                               Text="⚔ Перемога в підземеллі!"
+                               FontFamily="Georgia, Segoe UI"
+                               Foreground="{StaticResource AccentGoldBrush}"
+                               FontSize="19" FontWeight="Bold"/>
+                    <TextBlock x:Name="TxtDungeonName"
+                               Foreground="{StaticResource TextPrimaryBrush}"
+                               FontSize="14" FontWeight="SemiBold" Margin="0,2,0,0"/>
+                    <TextBlock x:Name="TxtCompletedAt"
+                               Foreground="{StaticResource TextMutedBrush}"
+                               FontSize="11.5" Margin="0,2,0,0"/>
+                </StackPanel>
+            </DockPanel>
+
+            <!-- Статистика рейду -->
+            <Border Background="{StaticResource BgCardBrush}" BorderBrush="{StaticResource BorderSubtleBrush}" BorderThickness="1"
+                    CornerRadius="8" Padding="12" Margin="0,0,0,12">
+                <StackPanel>
+                    <DockPanel Margin="0,2">
+                        <TextBlock Text="Нагорода за рейд:" Foreground="{StaticResource TextMutedBrush}" FontSize="13" VerticalAlignment="Center"/>
+                        <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                            <Image x:Name="ImgRewardCoin" Width="18" Height="18" Margin="0,0,6,0"/>
+                            <TextBlock x:Name="TxtReward" Text="0 міді" Foreground="{StaticResource AccentGreenBrush}" FontSize="14" FontWeight="Bold"/>
+                        </StackPanel>
+                    </DockPanel>
+
+                    <Grid Margin="0,6,0,2">
+                        <TextBlock Text="Сила героя під час бою:" Foreground="{StaticResource TextMutedBrush}" FontSize="13"/>
+                        <TextBlock x:Name="TxtGearScore" Text="0" Foreground="{StaticResource AccentGoldBrush}" FontSize="14" FontWeight="Bold" HorizontalAlignment="Right"/>
+                    </Grid>
+                </StackPanel>
+            </Border>
+
+            <!-- Здобич (випалий предмет) -->
+            <Border x:Name="DropCard" Background="{StaticResource BgCardBrush}" BorderBrush="{StaticResource BorderSubtleBrush}" BorderThickness="1"
+                    CornerRadius="8" Padding="12" Margin="0,0,0,14">
+                <StackPanel>
+                    <TextBlock Text="🎁 Здобич з підземелля" Foreground="{StaticResource AccentGoldBrush}" FontWeight="Bold" FontSize="13" Margin="0,0,0,8"/>
+
+                    <TextBlock x:Name="TxtNoDrop"
+                               Text="Цього разу спорядження не випало."
+                               Foreground="{StaticResource TextMutedBrush}" FontSize="12" TextWrapping="Wrap"/>
+
+                    <DockPanel x:Name="DroppedItemPanel" Visibility="Collapsed">
+                        <Border Width="48" Height="48" Background="{StaticResource BgDarkBrush}"
+                                BorderBrush="{StaticResource BorderSubtleBrush}" BorderThickness="1"
+                                CornerRadius="6" Padding="4" Margin="0,0,12,0">
+                            <Image x:Name="ImgDroppedItem"/>
+                        </Border>
+                        <StackPanel VerticalAlignment="Center">
+                            <TextBlock x:Name="TxtDroppedName" Foreground="{StaticResource TextPrimaryBrush}" FontWeight="Bold" FontSize="14" TextWrapping="Wrap"/>
+                            <TextBlock x:Name="TxtDroppedDetails" FontSize="12" FontWeight="SemiBold" TextWrapping="Wrap"/>
+                        </StackPanel>
+                    </DockPanel>
+                </StackPanel>
+            </Border>
+
+            <TextBlock x:Name="TxtResultMessage" Foreground="{StaticResource TextMutedBrush}" FontSize="12"
+                       TextWrapping="Wrap" Margin="0,0,0,14"/>
+
+            <!-- Кнопки -->
+            <DockPanel LastChildFill="False">
+                <Button Content="📜 Журнал боїв" Style="{StaticResource AccentButtonStyle}" Height="34" Padding="14,6" Click="BtnHistory_Click"/>
+                <Button DockPanel.Dock="Right" Content="Закрити" Style="{StaticResource PrimaryButtonStyle}" Height="34" Width="110" IsDefault="True" Click="BtnClose_Click"/>
+            </DockPanel>
+        </StackPanel>
+    </Border>
+</Window>

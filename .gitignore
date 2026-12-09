@@ -424,3 +424,20 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# ============================================================
+# Project-specific exclusions (keep only WPF app source files)
+# ============================================================
+# Coursework documents, diagrams, screenshots, and scripts
+Coursework/
+*.docx
+*.pdf
+
+# Database SQL scripts and backups
+Database/
+*.sql
+*.bak
+
+# Local icon generator and exported audit reports
+Tools/
+*Audit*.txt

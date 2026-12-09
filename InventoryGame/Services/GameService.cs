@@ -1,74 +1,91 @@
-﻿using System.Collections.Generic;
-using System.Linq;
+using System.Data;
+using Microsoft.Data.SqlClient;
 using Microsoft.EntityFrameworkCore;
 using InventoryGame.Models;
 
 namespace InventoryGame.Services
 {
-    public class GameService
+    /// <summary>
+    /// Сервісний шар гри. Уся робота з БД — тут, сторінки XAML лише викликають методи.
+    /// Клас розбитий на partial-файли за темами:
+    ///   GameService.Auth.cs      — вхід, реєстрація, вихід;
+    ///   GameService.Inventory.cs — інвентар поточного гравця;
+    ///   GameService.Shop.cs      — магазин (usp_FindItems, usp_BuyItem, usp_SellItem);
+    ///   GameService.Dungeons.cs  — рейди, лідерборд, журнал боїв;
+    ///   GameService.Admin.cs     — журнал аудиту та експорт звіту.
+    /// </summary>
+    public partial class GameService
     {
-        public Player? LoginByNickname(string nickname)
+        private static readonly OperationResult NotLoggedIn = OperationResult.Fail("Спочатку увійдіть у гру.");
+        private static readonly OperationResult BlockedByRaid = OperationResult.Fail("Дія заблокована: ви зараз перебуваєте у рейді.");
+
+        /// <summary>Виконує запит на читання. Помилку БД перетворює на зрозуміле повідомлення.</summary>
+        private static async Task<T> QueryAsync<T>(Func<InventoryDbContext, Task<T>> query, string errorText)
         {
-            using var db = new InventoryDbContext();
-
-            if (string.IsNullOrWhiteSpace(nickname))
-                return db.Players.FirstOrDefault();
-
-            return db.Players.FirstOrDefault(p => p.Nickname == nickname);
-        }
-
-        public Player? GetPlayer(int playerId)
-        {
-            using var db = new InventoryDbContext();
-            return db.Players.FirstOrDefault(p => p.PlayerId == playerId);
-        }
-
-        public List<PlayerInventory> GetPlayerInventory(int playerId)
-        {
-            using var db = new InventoryDbContext();
-            return db.PlayerInventories
-                .Include(pi => pi.Item)
-                .Include(pi => pi.Rarity)
-                .Where(pi => pi.PlayerId == playerId)
-                .ToList();
-        }
-
-        public void SetItemEquipped(int inventoryId, bool isEquipped)
-        {
-            using var db = new InventoryDbContext();
-            var invItem = db.PlayerInventories.FirstOrDefault(pi => pi.InventoryId == inventoryId);
-            if (invItem != null)
+            try
             {
-                invItem.IsEquipped = isEquipped;
-                db.SaveChanges();
+                await using var db = new InventoryDbContext();
+                return await query(db);
+            }
+            catch (Exception ex) when (ex is SqlException or DbUpdateException or InvalidOperationException)
+            {
+                throw new InvalidOperationException($"{errorText}: {ex.GetBaseException().Message}", ex);
             }
         }
 
-        public List<Item> GetShopItems()
+        /// <summary>Виконує дію, що змінює дані. Завжди повертає OperationResult.</summary>
+        private static async Task<OperationResult> ActionAsync(Func<InventoryDbContext, Task<OperationResult>> action, string errorText)
         {
-            using var db = new InventoryDbContext();
-            return db.Items.Include(i => i.Slot).OrderBy(i => i.Cost).ToList();
-        }
-
-        public int BuyItem(int playerId, int itemId)
-        {
-            using var db = new InventoryDbContext();
-            var returnCode = new Microsoft.Data.SqlClient.SqlParameter("@ReturnVal", System.Data.SqlDbType.Int)
+            try
             {
-                Direction = System.Data.ParameterDirection.Output
-            };
-
-            db.Database.ExecuteSqlRaw(
-                "EXEC @ReturnVal = dbo.usp_BuyItem @p0, @p1",
-                returnCode, playerId, itemId);
-
-            return returnCode.Value is int val ? val : 1;
+                await using var db = new InventoryDbContext();
+                return await action(db);
+            }
+            catch (Exception ex) when (ex is SqlException or DbUpdateException or InvalidOperationException)
+            {
+                return OperationResult.Fail($"{errorText}: {ex.GetBaseException().Message}");
+            }
         }
 
-        public List<Dungeon> GetDungeons()
+        private static void EnsureLoggedIn()
         {
-            using var db = new InventoryDbContext();
-            return db.Dungeons.OrderBy(d => d.RequiredGearScore).ToList();
+            if (!CurrentSession.IsLoggedIn)
+                throw new InvalidOperationException("Спочатку увійдіть у гру.");
         }
+
+        private static void EnsureAdmin()
+        {
+            if (!CurrentSession.IsAdmin)
+                throw new UnauthorizedAccessException("Доступ лише для адміністратора.");
+        }
+
+        // ---------- Параметри для виклику збережених процедур ----------
+
+        private static SqlParameter Input(string name, object? value)
+            => new(name, value ?? DBNull.Value);
+
+        private static SqlParameter ReturnCodeParam()
+            => new("@ReturnCode", SqlDbType.Int) { Direction = ParameterDirection.Output };
+
+        private static SqlParameter IntOutput(string name)
+            => new(name, SqlDbType.Int) { Direction = ParameterDirection.Output };
+
+        private static SqlParameter BitOutput(string name)
+            => new(name, SqlDbType.Bit) { Direction = ParameterDirection.Output };
+
+        private static SqlParameter MoneyOutput(string name)
+            => new(name, SqlDbType.Decimal) { Precision = 38, Scale = 0, Direction = ParameterDirection.Output };
+
+        private static int ReadInt(SqlParameter parameter, int fallback = -1)
+            => parameter.Value is int value ? value : fallback;
+
+        private static int? ReadNullableInt(SqlParameter parameter)
+            => parameter.Value is int value ? value : null;
+
+        private static bool ReadBool(SqlParameter parameter)
+            => parameter.Value is bool value && value;
+
+        private static decimal ReadMoney(SqlParameter parameter)
+            => parameter.Value is decimal value ? value : 0m;
     }
 }

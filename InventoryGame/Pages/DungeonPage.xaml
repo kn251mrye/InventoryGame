@@ -1,6 +1,63 @@
-﻿<Page x:Class="InventoryGame.Pages.DungeonPage"
+<Page x:Class="InventoryGame.Pages.DungeonPage"
       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-      Background="#1E1E2E">
-    <StackPanel x:Name="DungeonsPanel" Margin="20"/>
+      Background="{StaticResource BgDarkBrush}">
+    <Grid Margin="14">
+        <Border Style="{StaticResource CardBorderStyle}">
+            <DockPanel>
+                <!-- Верхня панель: заголовок, кнопки прокрутки стрічки та журнал боїв -->
+                <DockPanel DockPanel.Dock="Top" Margin="0,0,0,10" LastChildFill="False">
+                    <StackPanel>
+                        <TextBlock Text="🏰 Підземелля та бойові походи" Style="{StaticResource SectionTitleStyle}" Margin="0,0,0,2"/>
+                        <TextBlock Text="Гортайте картки горизонтально (коліщатком миші або кнопками ◀ ▶). Одночасно герой може перебувати лише в одному рейді."
+                                   Foreground="{StaticResource TextMutedBrush}" FontSize="11"/>
+                    </StackPanel>
+
+                    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+                        <Button Content="◀" Style="{StaticResource SecondaryButtonStyle}" Width="34" Height="32" Padding="0" Margin="0,0,4,0"
+                                ToolTip="Прокрутити вліво" Click="BtnScrollLeft_Click"/>
+                        <Button Content="▶" Style="{StaticResource SecondaryButtonStyle}" Width="34" Height="32" Padding="0" Margin="0,0,10,0"
+                                ToolTip="Прокрутити вправо" Click="BtnScrollRight_Click"/>
+                        <Button Content="📜 Журнал боїв" Style="{StaticResource AccentButtonStyle}" Height="32" Margin="0,0,8,0" Click="BtnBattleLog_Click"/>
+                        <Button Content="Оновити" Style="{StaticResource SecondaryButtonStyle}" Height="32" Click="BtnRefresh_Click"/>
+                    </StackPanel>
+                </DockPanel>
+
+                <!-- Банер активного рейду -->
+                <Border x:Name="RaidActiveBanner" DockPanel.Dock="Top" Visibility="Collapsed"
+                        Background="#3B2318" BorderBrush="{StaticResource AccentGoldBrush}" BorderThickness="1.3"
+                        CornerRadius="8" Padding="12,9" Margin="0,0,0,10">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="240"/>
+                        </Grid.ColumnDefinitions>
+                        <StackPanel VerticalAlignment="Center">
+                            <TextBlock x:Name="TxtActiveRaidInfo" Text="⚔ Похід триває..."
+                                       Foreground="{StaticResource AccentGoldBrush}" FontWeight="Bold" FontSize="13"/>
+                            <TextBlock Text="Дочекайтеся повернення героя — нагорода та можлива здобич з'являться у вікні підсумків."
+                                       Foreground="{StaticResource TextMutedBrush}" FontSize="11"/>
+                        </StackPanel>
+                        <ProgressBar x:Name="ActiveRaidProgress" Grid.Column="1" Height="16" VerticalAlignment="Center"
+                                     Minimum="0" Maximum="100" Value="0"
+                                     Background="{StaticResource BgDarkBrush}" Foreground="{StaticResource AccentGoldBrush}"
+                                     BorderBrush="{StaticResource BorderSubtleBrush}" BorderThickness="1"/>
+                    </Grid>
+                </Border>
+
+                <TextBlock x:Name="TxtDungeonStatus" DockPanel.Dock="Top"
+                           FontSize="12" FontWeight="SemiBold"
+                           Margin="0,0,0,6" TextWrapping="Wrap"/>
+
+                <!-- Адаптивна горизонтальна стрічка карток підземель -->
+                <ScrollViewer x:Name="DungeonScroller"
+                              HorizontalScrollBarVisibility="Auto"
+                              VerticalScrollBarVisibility="Disabled"
+                              SizeChanged="DungeonScroller_SizeChanged"
+                              PreviewMouseWheel="DungeonScroller_PreviewMouseWheel">
+                    <StackPanel x:Name="DungeonsPanel" Orientation="Horizontal" VerticalAlignment="Center" Margin="4,4"/>
+                </ScrollViewer>
+            </DockPanel>
+        </Border>
+    </Grid>
 </Page>
